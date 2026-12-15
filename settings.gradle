@@ -1,0 +1,10 @@
+pluginManagement {
+    repositories {
+        // General dependencies should be checked here before Fabric's Maven.
+        gradlePluginPortal()
+        mavenCentral()
+        maven { url = 'https://maven.fabricmc.net/' }
+    }
+}
+
+rootProject.name = 'blackhole-mod'
